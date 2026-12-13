@@ -1,0 +1,53 @@
+
+Date,Student,Category,Amount
+2026-11-01,Student 1,Food,150
+2026-11-02,Student 1,Transportation,50
+2026-11-03,Student 1,School Supplies,200
+2026-11-04,Student 1,Food,120
+2026-11-05,Student 2,Food,180
+2026-11-06,Student 2,Transportation,80
+2026-11-07,Student 2,School Supplies,150
+2026-11-08,Student 2,Others,100
+2026-11-09,Student 3,Food,200
+2026-11-10,Student 3,Transportation,60
+2026-11-11,Student 3,School Supplies,250
+2026-11-12,Student 3,Others,150
+2026-11-13,Student 4,Food,100
+2026-11-14,Student 4,Transportation,50
+2026-11-15,Student 4,School Supplies,100
+2026-11-16,Student 4,Others,200
+2026-11-17,Student 5,Food,250
+2026-11-18,Student 5,Transportation,100
+2026-11-19,Student 5,School Supplies,180
+2026-11-20,Student 5,Others,120
+
+2026-11-21,Student 6,Food,180
+2026-11-22,Student 6,Transportation,60
+2026-11-23,Student 6,School Supplies,220
+2026-11-24,Student 6,Others,100
+2026-11-25,Student 6,Food,150
+2026-11-26,Student 6,Transportation,50
+2026-11-21,Student 7,Food,200
+2026-11-22,Student 7,Transportation,80
+2026-11-23,Student 7,School Supplies,180
+2026-11-24,Student 7,Others,120
+2026-11-25,Student 7,Food,170
+2026-11-26,Student 7,Transportation,70
+2026-11-21,Student 8,Food,130
+2026-11-22,Student 8,Transportation,50
+2026-11-23,Student 8,School Supplies,250
+2026-11-24,Student 8,Others,150
+2026-11-25,Student 8,Food,190
+2026-11-26,Student 8,Transportation,60
+2026-11-21,Student 9,Food,220
+2026-11-22,Student 9,Transportation,90
+2026-11-23,Student 9,School Supplies,160
+2026-11-24,Student 9,Others,180
+2026-11-25,Student 9,Food,200
+2026-11-26,Student 9,Transportation,80
+2026-11-21,Student 10,Food,160
+2026-11-22,Student 10,Transportation,70
+2026-11-23,Student 10,School Supplies,300
+2026-11-24,Student 10,Others,130
+2026-11-25,Student 10,Food,210
+2026-11-26,Student 10,Transportation,60
